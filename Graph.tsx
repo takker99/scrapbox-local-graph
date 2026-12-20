@@ -46,7 +46,6 @@ interface Data {
 const repelForce = 0.7;
 const opacityScale = 5;
 const scale = 1.2;
-const fontSize = 0.7;
 
 export interface GraphProps {
   linkData: LinkData;
@@ -361,7 +360,7 @@ const NodeComponent = (
       </a>
       <text
         dx={0}
-        dy={"8px"}
+        dy="8px"
         text-anchor="middle"
         dominant-baseline="text-before-edge"
         style={{ opacity: opacityScale, "pointer-events": "none" }}
