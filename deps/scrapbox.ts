@@ -1,5 +1,10 @@
-export * from "https://raw.githubusercontent.com/takker99/scrapbox-userscript-std/0.23.1/browser/dom/mod.ts";
-export * from "https://raw.githubusercontent.com/takker99/scrapbox-userscript-std/0.23.1/title.ts";
-export type { Scrapbox } from "https://raw.githubusercontent.com/scrapbox-jp/types/0.4.2/userscript.ts";
-export type { Page } from "https://raw.githubusercontent.com/scrapbox-jp/types/0.4.2/rest.ts";
-export * from "https://raw.githubusercontent.com/takker99/scrapbox-userscript-std/0.23.1/rest/mod.ts";
+export * from "jsr:@cosense/std@0.33.0/browser/dom";
+export * from "jsr:@cosense/std@0.33.0/title";
+export type { Scrapbox } from "jsr:@cosense/types@0.12.0/userscript";
+export type {
+  Links1hopResponse,
+  Links2hopResponse,
+  Page,
+  RelatedPage,
+} from "jsr:@cosense/types@0.12.0/rest";
+export * from "jsr:@cosense/std@0.33.0/rest";
